@@ -7,7 +7,7 @@
         <div class="w-80 max-w-80 space-y-6">
             <flux:heading class="text-center" size="xl">Selamat Datang</flux:heading>
             <div class="space-y-4">
-                <flux:button class="w-full">
+                <flux:button class="w-full" href="{{ route('google.login') }}">
                     <flux:icon.envelope />
                     Login dengan akun Polines
                 </flux:button>
